@@ -1,0 +1,23 @@
+{% import "macros.html" as macros %}
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    {% block head %}
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="../CSS/styles.css">
+    <title>{% block title %}{% endblock %}</title>
+    {% endblock %}
+</head>
+<body>
+    <header>
+        <div class="nav">
+            {% block nav %}{% endblock %}
+        </div>
+    </header>
+    <article>
+        <div class="content">
+            {% block content %}{% endblock %}
+        </div>
+    </article>
+</body>
+</html>

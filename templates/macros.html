@@ -1,0 +1,30 @@
+{% macro render_table(df) %}
+<table>
+    <tr>
+        {% for name in df.dtypes.index %}
+        <th>{{ name }}</th>
+        {% endfor %}
+    </tr>
+    <tbody>
+        {% for row in range(df.shape[0]) %}
+        <tr>
+            {% for name in df.dtypes.index %}
+            <td>{{ df.loc[row, name] }}</td>
+            {% endfor %}
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+{% endmacro %}
+
+{% macro render_select(list_data, len, selected=0, name="select") %}
+<select name="{{ name }}">
+    {% for i in range(len(list_data)) %}
+        {% if i == selected %}
+        <option value="{{ i }}" selected>{{ list_data[i] }}</option>
+        {% else %}
+        <option value="{{ i }}">{{ list_data[i] }}</option>
+        {% endif %}
+    {% endfor %}
+</select>
+{% endmacro %}

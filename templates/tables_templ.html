@@ -1,0 +1,70 @@
+{% extends "main_templ.html" %}
+
+{% block title %}
+База данных
+{% endblock %}
+
+{% block nav %}
+<div>
+    <h2>Мобильные телефоны</h2>
+</div>
+<div class="menu">
+    <a href="index.html">Главная</a>
+    <a class="active" href="tables.html">База данных</a>
+    <a href="groups.html">Статистика</a>
+    <a href="reviews.html">Поиск и сортировка</a>
+</div>
+{% endblock %}
+
+{% block content %}
+<div class="page-flex">
+    <div class="left-panel">
+        <form>
+            <h3>Выберите таблицы</h3>
+            {% for i in range(len(tables)) %}
+            <p>
+                {% if i in tables_checked %}
+                <input type="checkbox" name="tables" value="{{ i }}" checked>
+                {% else %}
+                <input type="checkbox" name="tables" value="{{ i }}">
+                {% endif %}
+                {{ tables[i] }}
+            </p>
+            {% endfor %}
+            <p>
+                <input type="submit" name="submit" value="Показать">
+            </p>
+        </form>
+    </div>
+
+    <div class="right-panel">
+        {% if 0 in tables_checked %}
+        <div class="table-block">
+            <h3>Страны</h3>
+            {{ macros.render_table(df_country) }}
+        </div>
+        {% endif %}
+
+        {% if 1 in tables_checked %}
+        <div class="table-block">
+            <h3>Бренды</h3>
+            {{ macros.render_table(df_brand) }}
+        </div>
+        {% endif %}
+
+        {% if 2 in tables_checked %}
+        <div class="table-block">
+            <h3>Модели</h3>
+            {{ macros.render_table(df_model) }}
+        </div>
+        {% endif %}
+
+        {% if 3 in tables_checked %}
+        <div class="table-block">
+            <h3>Отзывы</h3>
+            {{ macros.render_table(df_review) }}
+        </div>
+        {% endif %}
+    </div>
+</div>
+{% endblock %}

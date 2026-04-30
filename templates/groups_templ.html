@@ -1,0 +1,42 @@
+{% extends "main_templ.html" %}
+
+{% block title %}
+Статистика
+{% endblock %}
+
+{% block nav %}
+<div>
+    <h2>Мобильные телефоны</h2>
+</div>
+<div class="menu">
+    <a href="index.html">Главная</a>
+    <a href="tables.html">База данных</a>
+    <a class="active" href="groups.html">Статистика</a>
+    <a href="reviews.html">Поиск и сортировка</a>
+</div>
+{% endblock %}
+
+{% block content %}
+{% set list = ['странам', 'брендам', 'тональности', 'моделям'] %}
+<div class="page-flex">
+    <div class="left-panel">
+        <form>
+            <h3>Группировка</h3>
+            <p>
+                по {{ macros.render_select(list, len, index_group) }}
+            </p>
+            <p>
+                <input type="submit" name="submit" value="Показать">
+            </p>
+        </form>
+    </div>
+
+    <div class="right-panel">
+        <div class="table-block">
+            <h3>Статистика по {{ list[index_group] }}</h3>
+            <img class="chart" src="../images/stat.jpg" alt="Диаграмма">
+            {{ macros.render_table(df_group) }}
+        </div>
+    </div>
+</div>
+{% endblock %}

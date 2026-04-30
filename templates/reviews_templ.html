@@ -1,0 +1,59 @@
+{% extends "main_templ.html" %}
+
+{% block title %}
+Поиск и сортировка
+{% endblock %}
+
+{% block nav %}
+<div>
+    <h2>Мобильные телефоны</h2>
+</div>
+<div class="menu">
+    <a href="index.html">Главная</a>
+    <a href="tables.html">База данных</a>
+    <a href="groups.html">Статистика</a>
+    <a class="active" href="reviews.html">Поиск и сортировка</a>
+</div>
+{% endblock %}
+
+{% block content %}
+<div class="page-flex">
+    <div class="left-panel">
+        <form>
+            <h3>Фильтры и сортировка</h3>
+
+            <p>Текст отзыва</p>
+            <p><input type="text" name="title" value=""></p>
+
+            <p>Страна</p>
+            <p>{{ macros.render_select(country_list, len, 0, "country") }}</p>
+
+            <p>Бренд</p>
+            <p>{{ macros.render_select(brand_list, len, 0, "brand") }}</p>
+
+            <p>Модель</p>
+            <p>{{ macros.render_select(model_list, len, 0, "model") }}</p>
+
+            <p>Сортировать по</p>
+            <p>{{ macros.render_select(sort_list, len, 0, "sort") }}</p>
+
+            <p>Порядок</p>
+            <p>
+                <input type="radio" name="order" checked> по возрастанию
+            </p>
+            <p>
+                <input type="radio" name="order"> по убыванию
+            </p>
+
+            <p><input type="submit" value="Показать"></p>
+        </form>
+    </div>
+
+    <div class="right-panel">
+        <div class="table-block">
+            <h3>Отзывы</h3>
+            {{ macros.render_table(df_reviews) }}
+        </div>
+    </div>
+</div>
+{% endblock %}
