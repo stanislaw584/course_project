@@ -9,10 +9,10 @@
     <h2>Мобильные телефоны</h2>
 </div>
 <div class="menu">
-    <a href="index.html">Главная</a>
-    <a class="active" href="tables.html">База данных</a>
-    <a href="groups.html">Статистика</a>
-    <a href="reviews.html">Поиск и сортировка</a>
+    <a href={{ url_for("create_index") }}>Главная</a>
+    <a class="active" href={{ url_for("create_tables") }}>База данных</a>
+    <a href={{ url_for("create_groups") }}>Статистика</a>
+    <a href={{ url_for("create_reviews") }}>Поиск и сортировка</a>
 </div>
 {% endblock %}
 

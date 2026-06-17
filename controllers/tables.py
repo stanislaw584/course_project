@@ -1,14 +1,14 @@
-from jinja2 import Environment, FileSystemLoader
+from app import app
+from flask import render_template, request
+import numpy as np
 
-from models.tables_model import get_brand, get_country, get_model, get_review
 from utils import get_db_connection
+from models.tables_model import get_brand, get_country, get_model, get_review
 
 
+@app.route("/tables", methods=["get"])
 def create_tables():
     conn = get_db_connection()
-
-    env = Environment(loader=FileSystemLoader("templates/"))
-    template = env.get_template("tables_templ.html")
 
     df_country = get_country(conn)
     df_brand = get_brand(conn)
@@ -16,9 +16,14 @@ def create_tables():
     df_review = get_review(conn)
 
     tables = ["Страны", "Бренды", "Модели", "Отзывы"]
-    tables_checked = [0, 1, 2, 3]
 
-    result_html = template.render(
+    if request.values.get("submit"):
+        tables_checked = np.array(request.values.getlist("tables"), dtype=int)
+    else:
+        tables_checked = [0, 1, 2, 3]
+
+    result_html = render_template(
+        "tables_templ.html",
         df_country=df_country,
         df_brand=df_brand,
         df_model=df_model,
@@ -28,8 +33,5 @@ def create_tables():
         len=len,
     )
 
-    f = open("HTML/tables.html", "w", encoding="utf-8-sig")
-    f.write(result_html)
-    f.close()
-
     conn.close()
+    return result_html

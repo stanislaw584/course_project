@@ -58,6 +58,7 @@ def get_review(conn):
         JOIN phone_model ON review.model_id = phone_model.model_id
         JOIN brand ON phone_model.brand_id = brand.brand_id
         ORDER BY review.review_id
+        LIMIT 500
         """,
         conn,
     )

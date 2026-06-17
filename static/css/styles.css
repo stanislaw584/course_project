@@ -1,0 +1,287 @@
+body {
+    background: white;
+    color: black;
+    font-family: Tahoma, sans-serif;
+    font-size: 14px;
+}
+
+header {
+    padding: 10px;
+    border-bottom: 1px solid black;
+}
+
+h2 {
+    margin: 0 0 10px 0;
+}
+
+a {
+    margin-right: 10px;
+    text-decoration: none;
+    color: black;
+}
+
+.menu a.active {
+    font-weight: bold;
+}
+
+.content {
+    padding: 10px;
+}
+
+.left-panel {
+    float: left;
+    width: 300px;
+    padding: 10px;
+    border: 1px solid black;
+    margin-right: 10px;
+}
+
+.right-panel {
+    margin-left: 330px;
+}
+
+.table-block {
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid black;
+}
+
+h3 {
+    margin-top: 0;
+}
+
+input {
+    padding: 4px 8px;
+}
+
+select {
+    width: 100%;
+}
+
+table {
+    width: 100%;
+    margin-top: 10px;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    border: 1px solid black;
+    padding: 4px;
+    text-align: left;
+}
+
+th {
+    font-weight: bold;
+}
+
+.chart {
+    width: 100%;
+    margin-bottom: 10px;
+    border: 1px solid black;
+}
+
+/* главная */
+div.page {
+    width: 1000px;
+    margin: 0 auto;
+}
+
+div.gallery-top {
+    width: 930px;
+    height: 245px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 5px;
+    margin-bottom: 20px;
+}
+
+div.big-left {
+    width: 215px;
+    height: 235px;
+    float: left;
+    margin-right: 4px;
+    text-align: center;
+    overflow: hidden;
+}
+
+div.big-left img {
+    display: block;
+    width: 205px;
+    height: 185px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 5px;
+    object-fit: contain;
+    object-position: center center;
+}
+
+div.big-left p {
+    margin-top: 7px;
+    font-size: 14px;
+}
+
+div.center-block {
+    width: 492px;
+    height: 235px;
+    float: left;
+    margin-right: 4px;
+}
+
+div.small-top {
+    width: 244px;
+    height: 115px;
+    float: left;
+    margin-right: 4px;
+    margin-bottom: 4px;
+    text-align: center;
+    overflow: hidden;
+}
+
+div.small-top img {
+    display: block;
+    width: 234px;
+    height: 88px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 0;
+    object-fit: contain;
+    object-position: center center;
+}
+
+div.small-top p {
+    margin-top: 4px;
+    font-size: 12px;
+}
+
+div.small-top-two {
+    width: 244px;
+    height: 115px;
+    float: left;
+    margin-bottom: 4px;
+    text-align: center;
+    overflow: hidden;
+}
+
+div.small-top-two img {
+    display: block;
+    width: 234px;
+    height: 88px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 0;
+    object-fit: contain;
+    object-position: center center;
+}
+
+div.small-top-two p {
+    margin-top: 4px;
+    font-size: 12px;
+}
+
+div.long-block {
+    width: 492px;
+    height: 116px;
+    float: left;
+    text-align: center;
+    overflow: hidden;
+}
+
+div.long-block img {
+    display: block;
+    width: 470px;
+    height: 88px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 0;
+    object-fit: contain;
+    object-position: center center;
+}
+
+div.long-block p {
+    margin-top: 4px;
+    font-size: 13px;
+}
+
+div.big-right {
+    width: 215px;
+    height: 235px;
+    float: left;
+    text-align: center;
+    overflow: hidden;
+}
+
+div.big-right img {
+    display: block;
+    width: 205px;
+    height: 185px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 5px;
+    object-fit: contain;
+    object-position: center center;
+}
+
+div.big-right p {
+    margin-top: 7px;
+    font-size: 14px;
+}
+
+div.cards {
+    clear: both;
+    padding-top: 5px;
+    text-align: center;
+}
+
+div.card {
+    width: 155px;
+    display: inline-block;
+    vertical-align: top;
+    text-align: center;
+    margin-right: 2px;
+}
+
+div.circle {
+    width: 82px;
+    height: 82px;
+    margin: 0 auto;
+    border-radius: 41px;
+    overflow: hidden;
+    background: #d9edf8;
+}
+
+div.circle img {
+    display: block;
+    width: 66px;
+    height: 66px;
+    margin-top: 8px;
+    margin-left: auto;
+    margin-right: auto;
+    object-fit: contain;
+}
+
+div.card h3 {
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+
+div.card p {
+    margin-top: 0;
+    margin-bottom: 5px;
+}
+
+div.card a {
+    display: inline-block;
+    padding: 2px 8px;
+    background: #2f9bf1;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+div.author {
+    margin-top: 30px;
+    border-top: 1px solid black;
+    text-align: center;
+    padding-top: 10px;
+}

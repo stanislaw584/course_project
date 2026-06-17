@@ -9,10 +9,10 @@
     <h2>Мобильные телефоны</h2>
 </div>
 <div class="menu">
-    <a href="index.html">Главная</a>
-    <a href="tables.html">База данных</a>
-    <a class="active" href="groups.html">Статистика</a>
-    <a href="reviews.html">Поиск и сортировка</a>
+    <a href={{ url_for("create_index") }}>Главная</a>
+    <a href={{ url_for("create_tables") }}>База данных</a>
+    <a class="active" href={{ url_for("create_groups") }}>Статистика</a>
+    <a href={{ url_for("create_reviews") }}>Поиск и сортировка</a>
 </div>
 {% endblock %}
 
@@ -34,7 +34,7 @@
     <div class="right-panel">
         <div class="table-block">
             <h3>Статистика по {{ list[index_group] }}</h3>
-            <img class="chart" src="../images/stat.jpg" alt="Диаграмма">
+            <img class="chart" src="{{ url_for('static', filename='images/stat.jpg') }}" alt="Диаграмма">
             {{ macros.render_table(df_group) }}
         </div>
     </div>
