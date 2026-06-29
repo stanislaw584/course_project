@@ -18,93 +18,144 @@
 
 {% block content %}
 <div class="page">
-        <div class="gallery-top">
-            <div class="big-left">
-                <img src="{{ url_for('static', filename='images/apple.jpg') }}" alt="Apple iPhone 15">
-                <p>Apple</p>
+    <div class="gallery-top">
+        <div class="big-left">
+            <img src="{{ url_for('static', filename='images/apple.jpg') }}" alt="Apple iPhone 15">
+            <p>Apple</p>
+        </div>
+
+        <div class="center-block">
+            <div class="small-top">
+                <img src="{{ url_for('static', filename='images/samsung.jpg') }}" alt="Samsung Galaxy S24 Ultra">
+                <p>Samsung</p>
             </div>
 
-            <div class="center-block">
-                <div class="small-top">
-                    <img src="{{ url_for('static', filename='images/samsung.jpg') }}" alt="Samsung Galaxy S24 Ultra">
-                    <p>Samsung</p>
-                </div>
+            <div class="small-top-two">
+                <img src="{{ url_for('static', filename='images/xiaomi.jpg') }}" alt="Xiaomi 14">
+                <p>Xiaomi</p>
+            </div>
 
-                <div class="small-top-two">
-                    <img src="{{ url_for('static', filename='images/xiaomi.jpg') }}" alt="Xiaomi 14">
-                    <p>Xiaomi</p>
-                </div>
-
-                <div class="long-block">
-                    <img src="{{ url_for('static', filename='images/google.jpg') }}" alt="Google Pixel 8 Pro">
-                    <p>Google</p>
-                </div>
+            <div class="long-block">
+                <img src="{{ url_for('static', filename='images/google.jpg') }}" alt="Google Pixel 8 Pro">
+                <p>Google</p>
             </div>
 
             <div class="big-right">
                 <img src="{{ url_for('static', filename='images/huawei.jpg') }}" alt="Huawei P60 Pro">
                 <p>Huawei</p>
             </div>
-        </div>
 
-        <div class="cards">
-            <div class="card">
-                <div class="circle">
-                    <img src="{{ url_for('static', filename='images/apple.jpg') }}" alt="Apple">
-                </div>
-                <h3>Apple</h3>
-                <p>Стильный телефон</p>
-                <a href={{ url_for("create_tables") }}>Подробнее</a>
-            </div>
-
-            <div class="card">
-                <div class="circle">
-                    <img src="{{ url_for('static', filename='images/samsung.jpg') }}" alt="Samsung">
-                </div>
-                <h3>Samsung</h3>
-                <p>Мощный экран</p>
-                <a href={{ url_for("create_tables") }}>Подробнее</a>
-            </div>
-
-            <div class="card">
-                <div class="circle">
-                    <img src="{{ url_for('static', filename='images/xiaomi.jpg') }}" alt="Xiaomi">
-                </div>
-                <h3>Xiaomi</h3>
-                <p>Хорошая цена</p>
-                <a href={{ url_for("create_tables") }}>Подробнее</a>
-            </div>
-
-            <div class="card">
-                <div class="circle">
-                    <img src="{{ url_for('static', filename='images/google.jpg') }}" alt="Google">
-                </div>
-                <h3>Google</h3>
-                <p>Отличная камера</p>
-                <a href={{ url_for("create_tables") }}>Подробнее</a>
-            </div>
-
-            <div class="card">
-                <div class="circle">
-                    <img src="{{ url_for('static', filename='images/huawei.jpg') }}" alt="Huawei">
-                </div>
-                <h3>Huawei</h3>
-                <p>Красивый дизайн</p>
-                <a href={{ url_for("create_tables") }}>Подробнее</a>
-            </div>
-
-            <div class="card">
-                <div class="circle">
-                    <img src="{{ url_for('static', filename='images/nokia.jpg') }}" alt="Nokia">
-                </div>
-                <h3>Nokia</h3>
-                <p>Надежный вариант</p>
-                <a href={{ url_for("create_tables") }}>Подробнее</a>
+            <div class="big-right-two">
+                <img src="{{ url_for('static', filename='images/nokia.jpg') }}" alt="Nokia">
+                <p>Nokia</p>
             </div>
         </div>
+    </div>
 
-        <div class="author">
-            <p>Автор страницы: Удовенко Станислав</p>
+    <div class="cards">
+        <div class="card">
+            <div class="circle">
+                <img src="{{ url_for('static', filename='images/apple.jpg') }}" alt="Apple">
+            </div>
+            <h3>Apple</h3>
+            <p>Стильный телефон</p>
+            <a href={{ url_for("create_tables") }}>Подробнее</a>
         </div>
+
+        <div class="card">
+            <div class="circle">
+                <img src="{{ url_for('static', filename='images/samsung.jpg') }}" alt="Samsung">
+            </div>
+            <h3>Samsung</h3>
+            <p>Мощный экран</p>
+            <a href={{ url_for("create_tables") }}>Подробнее</a>
+        </div>
+
+        <div class="card">
+            <div class="circle">
+                <img src="{{ url_for('static', filename='images/xiaomi.jpg') }}" alt="Xiaomi">
+            </div>
+            <h3>Xiaomi</h3>
+            <p>Хорошая цена</p>
+            <a href={{ url_for("create_tables") }}>Подробнее</a>
+        </div>
+
+        <div class="card">
+            <div class="circle">
+                <img src="{{ url_for('static', filename='images/google.jpg') }}" alt="Google">
+            </div>
+            <h3>Google</h3>
+            <p>Отличная камера</p>
+            <a href={{ url_for("create_tables") }}>Подробнее</a>
+        </div>
+
+        <div class="card">
+            <div class="circle">
+                <img src="{{ url_for('static', filename='images/huawei.jpg') }}" alt="Huawei">
+            </div>
+            <h3>Huawei</h3>
+            <p>Красивый дизайн</p>
+            <a href={{ url_for("create_tables") }}>Подробнее</a>
+        </div>
+
+        <div class="card">
+            <div class="circle">
+                <img src="{{ url_for('static', filename='images/nokia.jpg') }}" alt="Nokia">
+            </div>
+            <h3>Nokia</h3>
+            <p>Надёжный вариант</p>
+            <a href={{ url_for("create_tables") }}>Подробнее</a>
+        </div>
+    </div>
+
+    <div class="info-block info-block-left">
+        <div class="info-block-image">
+            <img src="{{ url_for('static', filename='images/samsung.jpg') }}" alt="Samsung">
+        </div>
+        <div class="info-block-text">
+            <h3>Samsung Galaxy</h3>
+            <p>Флагманские смартфоны Samsung с мощными экранами AMOLED, продвинутыми камерами и поддержкой стилуса S Pen в серии Ultra.</p>
+            <p>Отличный выбор для тех, кто ценит большой дисплей и высокую производительность в повседневных задачах.</p>
+            <a class="info-link" href={{ url_for("create_tables") }}>Подробнее&raquo;</a>
+        </div>
+    </div>
+
+    <div class="info-block info-block-right">
+        <div class="info-block-text">
+            <h3>Apple iPhone</h3>
+            <p>iPhone — линейка смартфонов Apple с чипами собственной разработки, камерами высокого класса и экосистемой iOS.</p>
+            <p>Устройства отличаются стильным дизайном, плавной работой и длительной поддержкой обновлений.</p>
+            <a class="info-link" href={{ url_for("create_tables") }}>Подробнее&raquo;</a>
+        </div>
+        <div class="info-block-image">
+            <img src="{{ url_for('static', filename='images/apple.jpg') }}" alt="Apple">
+        </div>
+    </div>
+
+    <div class="pink-row">
+        <div class="pink-card pink-card-top">
+            <h3>Xiaomi</h3>
+            <p>Смартфоны Xiaomi сочетают современные характеристики и доступную цену. Бренд предлагает широкий выбор моделей — от бюджетных до флагманских.</p>
+            <p>Популярны благодаря ёмким аккумуляторам, быстрой зарядке и качественным камерам.</p>
+            <div class="pink-card-image">
+                <img src="{{ url_for('static', filename='images/xiaomi.jpg') }}" alt="Xiaomi">
+            </div>
+            <a class="info-link info-link-right" href={{ url_for("create_tables") }}>Подробнее&raquo;</a>
+        </div>
+
+        <div class="pink-card pink-card-bottom">
+            <div class="pink-card-image">
+                <img src="{{ url_for('static', filename='images/google.jpg') }}" alt="Google Pixel">
+            </div>
+            <h3>Google Pixel</h3>
+            <p>Pixel — смартфоны Google с чистой версией Android и продвинутой обработкой фото на базе искусственного интеллекта.</p>
+            <p>Отличный вариант для любителей фотографии и тех, кто предпочитает минималистичный интерфейс.</p>
+            <a class="info-link info-link-left" href={{ url_for("create_tables") }}>Подробнее&raquo;</a>
+        </div>
+    </div>
+
+    <div class="author">
+        <p>Автор страницы: Удовенко Станислав</p>
+    </div>
 </div>
 {% endblock %}

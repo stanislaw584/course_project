@@ -5,9 +5,57 @@ body {
     font-size: 14px;
 }
 
+/* --- шапка --- */
 header {
-    padding: 10px;
-    border-bottom: 1px solid black;
+    background: #2f9bf1;
+    color: white;
+    padding: 0;
+    border-bottom: none;
+}
+
+header .nav {
+    width: 1000px;
+    margin: 0 auto;
+    padding: 12px 15px;
+    overflow: hidden;
+}
+
+header h2 {
+    float: left;
+    margin: 0;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+header h2::after {
+    content: "Каталог и обзоры смартфонов";
+    display: block;
+    font-size: 12px;
+    font-weight: normal;
+    opacity: 0.9;
+}
+
+header .menu {
+    float: right;
+    padding-top: 5px;
+}
+
+header a {
+    margin-right: 0;
+    text-decoration: none;
+    color: white;
+    padding: 8px 14px;
+    border-radius: 4px 4px 0 0;
+}
+
+header .menu a.active {
+    background: #1a7fd4;
+    font-weight: bold;
+}
+
+header .menu a:hover {
+    background: rgba(255, 255, 255, 0.15);
 }
 
 h2 {
@@ -18,10 +66,6 @@ a {
     margin-right: 10px;
     text-decoration: none;
     color: black;
-}
-
-.menu a.active {
-    font-weight: bold;
 }
 
 .content {
@@ -58,20 +102,20 @@ select {
     width: 100%;
 }
 
-table {
+.content table {
     width: 100%;
     margin-top: 10px;
     border-collapse: collapse;
 }
 
-th,
-td {
+.content th,
+.content td {
     border: 1px solid black;
     padding: 4px;
     text-align: left;
 }
 
-th {
+.content th {
     font-weight: bold;
 }
 
@@ -81,155 +125,161 @@ th {
     border: 1px solid black;
 }
 
-/* главная */
+/* --- главная --- */
 div.page {
     width: 1000px;
     margin: 0 auto;
 }
 
+div.page img {
+    object-fit: contain;
+    object-position: center center;
+}
+
+/* сетка фото: слева большой, справа 1+2+2 */
 div.gallery-top {
-    width: 930px;
-    height: 245px;
-    margin-left: auto;
-    margin-right: auto;
-    margin-top: 5px;
-    margin-bottom: 20px;
+    width: 980px;
+    height: 320px;
+    margin: 5px auto 25px auto;
+    overflow: hidden;
+}
+
+div.gallery-top p {
+    display: none;
 }
 
 div.big-left {
-    width: 215px;
-    height: 235px;
+    width: 389px;
+    height: 320px;
     float: left;
-    margin-right: 4px;
+    margin-right: 6px;
+    background: #b8eef5;
+    border-radius: 4px;
     text-align: center;
     overflow: hidden;
 }
 
 div.big-left img {
     display: block;
-    width: 205px;
-    height: 185px;
-    margin-left: auto;
-    margin-right: auto;
-    margin-top: 5px;
-    object-fit: contain;
-    object-position: center center;
-}
-
-div.big-left p {
-    margin-top: 7px;
-    font-size: 14px;
+    width: auto;
+    height: auto;
+    max-width: 380px;
+    max-height: 300px;
+    margin: 10px auto 0 auto;
 }
 
 div.center-block {
-    width: 492px;
-    height: 235px;
+    width: 585px;
+    height: 320px;
     float: left;
-    margin-right: 4px;
+    overflow: hidden;
 }
 
 div.small-top {
-    width: 244px;
-    height: 115px;
+    width: 585px;
+    height: 116px;
     float: left;
-    margin-right: 4px;
-    margin-bottom: 4px;
+    margin-bottom: 6px;
+    background: #f5dcc8;
+    border-radius: 4px;
     text-align: center;
     overflow: hidden;
 }
 
 div.small-top img {
     display: block;
-    width: 234px;
-    height: 88px;
-    margin-left: auto;
-    margin-right: auto;
-    margin-top: 0;
-    object-fit: contain;
-    object-position: center center;
-}
-
-div.small-top p {
-    margin-top: 4px;
-    font-size: 12px;
+    width: auto;
+    height: auto;
+    max-width: 570px;
+    max-height: 105px;
+    margin: 5px auto 0 auto;
 }
 
 div.small-top-two {
-    width: 244px;
-    height: 115px;
+    width: 289px;
+    height: 96px;
     float: left;
-    margin-bottom: 4px;
+    margin-right: 6px;
+    margin-bottom: 6px;
+    background: #d9edf8;
+    border-radius: 4px;
     text-align: center;
     overflow: hidden;
 }
 
 div.small-top-two img {
     display: block;
-    width: 234px;
-    height: 88px;
-    margin-left: auto;
-    margin-right: auto;
-    margin-top: 0;
-    object-fit: contain;
-    object-position: center center;
-}
-
-div.small-top-two p {
-    margin-top: 4px;
-    font-size: 12px;
+    width: auto;
+    height: auto;
+    max-width: 280px;
+    max-height: 88px;
+    margin: 4px auto 0 auto;
 }
 
 div.long-block {
-    width: 492px;
-    height: 116px;
+    width: 289px;
+    height: 96px;
     float: left;
+    margin-bottom: 6px;
+    background: #e8e8e8;
+    border-radius: 4px;
     text-align: center;
     overflow: hidden;
 }
 
 div.long-block img {
     display: block;
-    width: 470px;
-    height: 88px;
-    margin-left: auto;
-    margin-right: auto;
-    margin-top: 0;
-    object-fit: contain;
-    object-position: center center;
-}
-
-div.long-block p {
-    margin-top: 4px;
-    font-size: 13px;
+    width: auto;
+    height: auto;
+    max-width: 280px;
+    max-height: 88px;
+    margin: 4px auto 0 auto;
 }
 
 div.big-right {
-    width: 215px;
-    height: 235px;
+    width: 289px;
+    height: 96px;
     float: left;
+    margin-right: 6px;
+    background: #e8d4b8;
+    border-radius: 4px;
     text-align: center;
     overflow: hidden;
 }
 
 div.big-right img {
     display: block;
-    width: 205px;
-    height: 185px;
-    margin-left: auto;
-    margin-right: auto;
-    margin-top: 5px;
-    object-fit: contain;
-    object-position: center center;
+    width: auto;
+    height: auto;
+    max-width: 280px;
+    max-height: 88px;
+    margin: 4px auto 0 auto;
 }
 
-div.big-right p {
-    margin-top: 7px;
-    font-size: 14px;
+div.big-right-two {
+    width: 289px;
+    height: 96px;
+    float: left;
+    background: #f5c8d4;
+    border-radius: 4px;
+    text-align: center;
+    overflow: hidden;
 }
 
+div.big-right-two img {
+    display: block;
+    width: auto;
+    height: auto;
+    max-width: 280px;
+    max-height: 88px;
+    margin: 4px auto 0 auto;
+}
+
+/* карточки брендов */
 div.cards {
     clear: both;
-    padding-top: 5px;
+    width: 980px;
+    margin: 0 auto 25px auto;
     text-align: center;
 }
 
@@ -250,36 +300,186 @@ div.circle {
     background: #d9edf8;
 }
 
+div.card:nth-child(1) div.circle { background: #f5c8d4; }
+div.card:nth-child(2) div.circle { background: #b8eef5; }
+div.card:nth-child(3) div.circle { background: #f5dcc8; }
+div.card:nth-child(4) div.circle { background: #d9edf8; }
+div.card:nth-child(5) div.circle { background: #e8e8e8; }
+div.card:nth-child(6) div.circle { background: #e8d4b8; }
+
 div.circle img {
     display: block;
     width: 66px;
     height: 66px;
-    margin-top: 8px;
-    margin-left: auto;
-    margin-right: auto;
-    object-fit: contain;
+    margin: 8px auto 0 auto;
 }
 
 div.card h3 {
-    font-size: 20px;
-    margin-bottom: 5px;
+    font-size: 18px;
+    margin: 8px 0 5px 0;
 }
 
 div.card p {
-    margin-top: 0;
-    margin-bottom: 5px;
+    margin: 0 0 8px 0;
+    font-size: 13px;
 }
 
 div.card a {
     display: inline-block;
-    padding: 2px 8px;
+    padding: 4px 12px;
     background: #2f9bf1;
     color: white;
     text-decoration: none;
-    border-radius: 5px;
+    border-radius: 6px;
+    margin-right: 0;
+    font-size: 13px;
+}
+
+div.card a::after {
+    content: "»";
+}
+
+/* бежевые блоки */
+div.info-block {
+    clear: both;
+    width: 980px;
+    margin: 0 auto 18px auto;
+    background: #c8b8a5;
+    border-radius: 28px;
+    padding: 18px 22px;
+    overflow: hidden;
+    box-sizing: border-box;
+}
+
+div.info-block-image {
+    width: 400px;
+    height: 155px;
+    float: left;
+    background: white;
+    border-radius: 18px;
+    text-align: center;
+    line-height: 155px;
+    overflow: hidden;
+}
+
+div.info-block-image img {
+    display: inline-block;
+    vertical-align: middle;
+    width: auto;
+    height: auto;
+    max-width: 90%;
+    max-height: 140px;
+}
+
+div.info-block-text {
+    width: 510px;
+    float: right;
+    padding-left: 18px;
+    height: 155px;
+    display: flex;
+    flex-direction: column;
+}
+
+div.info-block-right div.info-block-image {
+    float: right;
+}
+
+div.info-block-right div.info-block-text {
+    float: left;
+    padding-left: 0;
+    padding-right: 18px;
+}
+
+div.info-block-text h3 {
+    font-size: 20px;
+    font-weight: bold;
+    margin: 0 0 8px 0;
+}
+
+div.info-block-text p {
+    margin: 0 0 6px 0;
+    line-height: 1.4;
+    font-size: 13px;
+}
+
+div.info-block-text a.info-link {
+    color: #2f9bf1;
+    font-weight: bold;
+    text-decoration: none;
+    margin-right: 0;
+    margin-top: auto;
+    align-self: flex-end;
+    font-size: 13px;
+}
+
+a.info-link {
+    color: #2f9bf1;
+    font-weight: bold;
+    text-decoration: none;
+    margin-right: 0;
+}
+
+/* розовые карточки */
+div.pink-row {
+    clear: both;
+    width: 980px;
+    margin: 0 auto 20px auto;
+    overflow: hidden;
+}
+
+div.pink-card {
+    width: 480px;
+    float: left;
+    background: #f5c8d4;
+    border-radius: 20px;
+    padding: 20px;
+    box-sizing: border-box;
+    min-height: 380px;
+}
+
+div.pink-card:first-child {
+    margin-right: 20px;
+}
+
+div.pink-card h3 {
+    font-size: 20px;
+    margin: 0 0 10px 0;
+}
+
+div.pink-card p {
+    margin: 0 0 8px 0;
+    line-height: 1.4;
+}
+
+div.pink-card-image {
+    background: white;
+    border-radius: 16px;
+    height: 160px;
+    text-align: center;
+    line-height: 160px;
+    margin: 10px 0;
+    overflow: hidden;
+}
+
+div.pink-card-image img {
+    display: inline-block;
+    vertical-align: middle;
+    width: auto;
+    height: auto;
+    max-width: 95%;
+    max-height: 150px;
+}
+
+a.info-link-right {
+    float: right;
+}
+
+a.info-link-left {
+    float: left;
 }
 
 div.author {
+    clear: both;
     margin-top: 30px;
     border-top: 1px solid black;
     text-align: center;
